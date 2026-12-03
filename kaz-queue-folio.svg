@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="620" height="232" viewBox="0 0 620 232" role="img"><title>Queue Bot</title><desc>Three illustrated queue tickets, not a screenshot.</desc>
+<rect x="0" y="0" width="620" height="232" rx="10" fill="#e8ebdc"/>
+<text x="30" y="40" font-family="Liberation Mono" font-size="17" font-weight="700" font-style="normal" fill="#3e553f">TELEGRAM TOOL</text>
+<text x="28" y="114" font-family="Liberation Sans" font-size="60" font-weight="700" font-style="normal" fill="#292b2e">Queue</text>
+<text x="28" y="171" font-family="Liberation Sans" font-size="60" font-weight="700" font-style="normal" fill="#292b2e">Bot</text>
+<g id="queue-ticket-illustration">
+<g id="ticket-03" transform="rotate(13 484 78)">
+<rect x="414" y="45" width="143" height="77" rx="5" fill="#abb8a4"/>
+<rect x="410" y="40" width="143" height="77" rx="5" fill="#c7d4be" stroke="#405741" stroke-width="2"/>
+<path d="M511 48h23" stroke="#81917a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M511 109h23" stroke="#81917a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M501 41v75" stroke="#6b826a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="3 5"/>
+<circle cx="553" cy="79" r="7" fill="#e8ebdc" stroke="#405741" stroke-width="1.6" />
+<text x="425" y="92" font-family="Liberation Mono" font-size="44" font-weight="700" font-style="normal" fill="#314737">03</text>
+</g>
+<g id="ticket-02" transform="rotate(4 439 111)">
+<rect x="369" y="78" width="143" height="77" rx="5" fill="#abb8a4"/>
+<rect x="365" y="73" width="143" height="77" rx="5" fill="#d7e1cd" stroke="#405741" stroke-width="2"/>
+<path d="M466 81h23" stroke="#81917a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M466 142h23" stroke="#81917a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M456 74v75" stroke="#6b826a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="3 5"/>
+<circle cx="508" cy="112" r="7" fill="#e8ebdc" stroke="#405741" stroke-width="1.6" />
+<text x="380" y="125" font-family="Liberation Mono" font-size="44" font-weight="700" font-style="normal" fill="#314737">02</text>
+</g>
+<g id="ticket-01" transform="rotate(-9 394 144)">
+<rect x="324" y="111" width="143" height="77" rx="5" fill="#abb8a4"/>
+<rect x="320" y="106" width="143" height="77" rx="5" fill="#eff5e6" stroke="#405741" stroke-width="2"/>
+<path d="M421 114h23" stroke="#81917a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M421 175h23" stroke="#81917a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M411 107v75" stroke="#6b826a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="3 5"/>
+<circle cx="463" cy="145" r="7" fill="#e8ebdc" stroke="#405741" stroke-width="1.6" />
+<text x="335" y="158" font-family="Liberation Mono" font-size="44" font-weight="700" font-style="normal" fill="#314737">01</text>
+</g>
+</g>
+</svg>

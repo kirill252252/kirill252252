@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="620" height="232" viewBox="0 0 620 232" role="img"><title>VFS Bot Checker</title><desc>An illustrated calendar: one opening, not a live availability display.</desc>
+<rect x="0" y="0" width="620" height="232" rx="10" fill="#f1e7d8"/>
+<text x="30" y="40" font-family="Liberation Mono" font-size="17" font-weight="700" font-style="normal" fill="#764c34">APPOINTMENT ALERTS</text>
+<text x="28" y="114" font-family="Liberation Sans" font-size="59" font-weight="700" font-style="normal" fill="#292b2e">VFS Bot</text>
+<text x="28" y="170" font-family="Liberation Sans" font-size="59" font-weight="700" font-style="normal" fill="#292b2e">Checker</text>
+<g id="calendar-illustration" transform="rotate(-8 468 117)">
+<rect x="372" y="46" width="203" height="149" rx="9" fill="#ceaf99"/>
+<rect x="366" y="39" width="203" height="149" rx="9" fill="#faf1e6" stroke="#6c4a35" stroke-width="2.2"/>
+<path d="M367 79h201" stroke="#6c4a35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M404 34v19" stroke="#6c4a35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M532 34v19" stroke="#6c4a35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="386" y="93" width="24" height="24" rx="3" fill="#e7d1ba"/>
+<rect x="386" y="132" width="24" height="24" rx="3" fill="#e7d1ba"/>
+<rect x="420" y="93" width="24" height="24" rx="3" fill="#e7d1ba"/>
+<rect x="420" y="132" width="24" height="24" rx="3" fill="#e7d1ba"/>
+<rect x="454" y="93" width="24" height="24" rx="3" fill="#e7d1ba"/>
+<rect x="454" y="132" width="24" height="24" rx="3" fill="#e7d1ba"/>
+<rect x="488" y="93" width="24" height="24" rx="3" fill="#e7d1ba"/>
+<rect x="488" y="132" width="24" height="24" rx="3" fill="#a34629"/>
+<rect x="522" y="93" width="24" height="24" rx="3" fill="#e7d1ba"/>
+<rect x="522" y="132" width="24" height="24" rx="3" fill="#e7d1ba"/>
+<path d="M494 145l5 5 9 -10" stroke="#fff5e3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+</svg>
