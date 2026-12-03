@@ -21,6 +21,8 @@ Orders from Chinese marketplaces, delivery tracking, and a manager dashboard.
 <td width="50%" valign="top">
 
 ### [Linzzle](https://github.com/Cardboard-Rockets/Linzzle)
+<img src="https://raw.githubusercontent.com/Cardboard-Rockets/Linzzle/HEAD/Assets/Textures/Logos/LinzzleLogo.png" alt="Linzzle game logo" width="220">
+
 A team-built 2D logistics game about assembling and wiring servers.
 
 Командная 2D-игра про сборку сервера и подключение его компонентов.
@@ -33,6 +35,8 @@ A team-built 2D logistics game about assembling and wiring servers.
 <td width="50%" valign="top">
 
 ### [Queue Bot](https://github.com/kirill252252/queue_bot_telegram)
+<img src="./queue-mark.svg" alt="" width="170">
+
 Keeps track of whose turn it is in a Telegram group.
 
 Ведёт очередь в групповом чате Telegram.
