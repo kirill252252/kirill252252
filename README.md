@@ -57,3 +57,10 @@ Telegram-бот, который отслеживает доступность з
 I also build Telegram bots and work on **Linzzle**, a team-built Unity game about assembling and wiring servers.
 
 </details>
+
+## 03 / Стек
+
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,postgres,docker,py,cs,unity&amp;perline=8&amp;theme=dark" width="370" alt="JavaScript, React, Node.js, PostgreSQL, Docker, Python, C# и Unity">
+
+**Веб:** JavaScript, React, Node.js / Express, PostgreSQL и Docker.  
+**Боты:** Python и Telegram Bot API. **Игры:** C# и Unity.
