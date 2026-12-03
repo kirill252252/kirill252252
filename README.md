@@ -1,23 +1,76 @@
-# Kaz / Kirill
+<img src="./profile-banner.svg" alt="Kaz | Web apps and Telegram bots" width="100%">
 
-**I build web apps and Telegram bots.** Most of my web work is with React, Node.js, and PostgreSQL. I use Python for Telegram bots and have built projects in Java and Unity.
+**I build web apps and Telegram bots.** Here are a few things I’ve worked on, from order tracking to a game about wiring servers.
 
-**Пишу веб-приложения и Telegram-ботов.** Для веба чаще всего использую React, Node.js и PostgreSQL. Ботов пишу на Python, ещё делал проекты на Java и в Unity.
+**Разрабатываю веб-приложения и Telegram-ботов.** Здесь мои проекты, от отслеживания заказов до игры про сборку серверов.
 
-## Selected projects / Проекты
+## Projects / Проекты
 
-| Project / Проект | Stack / Стек |
-| :--- | :--- |
-| **[Linzzle](https://github.com/Cardboard-Rockets/Linzzle)**<br>A team-built 2D logistics game about assembling and wiring a server.<br>Командная 2D-игра про сборку сервера и подключение его компонентов. | C# \| Unity |
-| **[Queue Bot](https://github.com/kirill252252/queue_bot_telegram)**<br>A Telegram bot that keeps track of whose turn it is in a group chat.<br>Telegram-бот, который ведёт очередь в групповом чате. | Python \| Telegram Bot API |
-| **[Gerund Bot](https://github.com/kirill252252/telegram_gerund_bot)**<br>A Telegram bot for practising English gerunds and infinitives. Development is paused.<br>Telegram-бот для практики герундия и инфинитива. Разработка на паузе. | Python \| Telegram Bot API |
-| **Kenny Shop**<br>Web app for ordering from Chinese marketplaces, tracking deliveries, and managing orders.<br>Веб-приложение для заказов с китайских маркетплейсов, отслеживания доставки и работы менеджера. | React \| Node.js \| PostgreSQL |
-| **VFS Bot Checker**<br>A Telegram bot for tracking appointment availability.<br>Telegram-бот для отслеживания доступности записи. | Telegram |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Stack / Стек
+### Kenny Shop
+Orders from Chinese marketplaces, delivery tracking, and a manager dashboard.
 
-| Area / Направление | Tools / Инструменты |
-| :--- | :--- |
-| Web / Веб | React \| JavaScript \| Node.js \| Express |
-| Data and testing / Данные и тестирование | PostgreSQL \| Docker \| Playwright |
-| Bots and other projects / Боты и другие проекты | Python \| Java \| C# \| Unity |
+Заказы с китайских маркетплейсов, отслеживание доставки и кабинет менеджера.
+
+<sub>React | Node.js | PostgreSQL</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [Linzzle](https://github.com/Cardboard-Rockets/Linzzle)
+A team-built 2D logistics game about assembling and wiring servers.
+
+Командная 2D-игра про сборку сервера и подключение его компонентов.
+
+<sub>C# | Unity</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Queue Bot](https://github.com/kirill252252/queue_bot_telegram)
+Keeps track of whose turn it is in a Telegram group.
+
+Ведёт очередь в групповом чате Telegram.
+
+<sub>Python | Telegram Bot API</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### VFS Bot Checker
+A Telegram bot that tracks appointment availability.
+
+Telegram-бот для отслеживания доступности записи.
+
+<sub>Telegram</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Gerund Bot](https://github.com/kirill252252/telegram_gerund_bot)
+A bot for practising English gerunds and infinitives. Development is paused.
+
+Бот для практики герундия и инфинитива. Разработка на паузе.
+
+<sub>Python | Telegram Bot API</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### Stack / Стек
+**Web / Веб**<br>React | JavaScript | Node.js | Express
+
+**Data & testing / Данные и тестирование**<br>PostgreSQL | Docker | Playwright
+
+**Other projects / Другие проекты**<br>Python | Java | C# | Unity
+
+</td>
+</tr>
+</table>

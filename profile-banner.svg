@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 208" role="img" aria-labelledby="title">
+  <title id="title">Kaz | Web apps and Telegram bots</title>
+  <rect width="960" height="208" rx="14" fill="#17211e"/>
+  <path d="M56 54h48M56 154h848" stroke="#90d5ad" stroke-width="2"/>
+  <text x="54" y="130" fill="#eff5ed" font-family="system-ui, sans-serif" font-size="78" font-weight="750">Kaz</text>
+  <text x="904" y="122" fill="#b9ddc9" font-family="system-ui, sans-serif" text-anchor="end" font-size="27">Web apps &amp; Telegram bots</text>
+</svg>
