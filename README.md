@@ -10,8 +10,15 @@
 | :--- | :--- |
 | **[Linzzle](https://github.com/Cardboard-Rockets/Linzzle)**<br>A team-built 2D logistics game about assembling and wiring a server.<br>Командная 2D-игра про сборку сервера и подключение его компонентов. | C# · Unity |
 | **[Queue Bot](https://github.com/kirill252252/queue_bot_telegram)**<br>A Telegram bot that keeps track of whose turn it is in a group chat.<br>Telegram-бот, который ведёт очередь в групповом чате. | Python · Telegram Bot API |
-| **[HabitsTracker](https://github.com/kirill252252/HabitsTracker)**<br>A habit tracker with daily activity logs and statistics.<br>Трекер ежедневных привычек со статистикой. | Java |
 | **[Gerund Bot](https://github.com/kirill252252/telegram_gerund_bot)**<br>A Telegram bot for practising English gerunds and infinitives. Development is paused.<br>Telegram-бот для практики герундия и инфинитива. Разработка на паузе. | Python · Telegram Bot API |
+
+## Private projects / Закрытые проекты
+
+**Kenny Shop** · Web app for ordering from Chinese marketplaces, tracking deliveries, and managing orders.<br>
+Веб-приложение для заказов с китайских маркетплейсов, отслеживания доставки и работы менеджера.
+
+**VFS Bot Checker** · Telegram bot for tracking appointment availability.<br>
+Telegram-бот для отслеживания доступности записи.
 
 ## Stack / Стек
 
