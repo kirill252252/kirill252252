@@ -1,41 +1,66 @@
-# Kaz
+<img src="./kaz-showcase-banner.svg" width="100%" alt="Kaz · веб-приложения и Telegram-боты">
 
-Я Кирилл. Пишу веб-приложения и Telegram-ботов, а с командой Cardboard Rockets делаю игры на Unity.
+## 01 / Kenny Shop
 
-[Кенни Шоп](#kenny-shop) · [Другие проекты](#другие-проекты) · [Стек](#стек)
+**Сервис заказов из Китая.** Покупатель видит сумму выкупа и следит за доставкой. Менеджер ведёт очередь заказов, добавляет складские фото, вес и трек-номер.
 
-## Kenny Shop
+<img src="./kenny-shop-home.jpg" width="100%" alt="Главная страница Kenny Shop: поиск товаров и оформление заказа">
 
-Сервис, через который можно заказать товар из Китая и следить за доставкой. Я связал в одной карточке сумму выкупа, складские фото, вес и трек-номер, чтобы не искать их по разным чатам.
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-26312D?logo=javascript&amp;logoColor=F7DF1E"> <img alt="React" src="https://img.shields.io/badge/React-26312D?logo=react&amp;logoColor=61DAFB"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-26312D?logo=nodedotjs&amp;logoColor=8CC84B"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-26312D?logo=postgresql&amp;logoColor=8DB9F2"> <img alt="Docker" src="https://img.shields.io/badge/Docker-26312D?logo=docker&amp;logoColor=67B7FF">
 
-<img src="./kenny-shop-home.jpg" width="100%" alt="Скриншот главной Kenny Shop с формой добавления товара по ссылке">
-
-<sub>Главная Kenny Shop. Сюда вставляют ссылку на товар, чтобы начать заказ.</sub>
-
-**В проекте:** React, Node.js / Express, PostgreSQL, Docker.
-
-## Другие проекты
+## 02 / Боты и игры
 
 <table>
 <tr>
-<td width="210" align="center" valign="middle"><a href="https://github.com/Cardboard-Rockets/Linzzle"><img src="https://raw.githubusercontent.com/Cardboard-Rockets/Linzzle/HEAD/Assets/Textures/Logos/LinzzleLogo.png" width="164" alt="Оригинальный логотип игры Linzzle"></a></td>
-<td valign="middle"><b><a href="https://github.com/Cardboard-Rockets/Linzzle">Linzzle</a></b><br>Командная 2D-игра про сборку сервера. Игрок подключает компоненты и разбирается, за что каждый отвечает.<br><br><sub>Cardboard Rockets · Unity / C#</sub></td>
+<td width="50%" valign="top">
+<a href="https://github.com/kirill252252/queue_bot_telegram"><img src="./kaz-queue-cover.svg" width="560" alt="Queue Bot — открыть репозиторий"></a>
+<br><br>
+<b><a href="https://github.com/kirill252252/queue_bot_telegram">Queue Bot</a></b><br>
+Показывает в Telegram-группе, чья очередь.
+<br><br>
+<img alt="Python" src="https://img.shields.io/badge/Python-26312D?logo=python&amp;logoColor=FFDB66"> <img alt="Telegram Bot API" src="https://img.shields.io/badge/Telegram_Bot_API-26312D?logo=telegram&amp;logoColor=69BFFA">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Cardboard-Rockets/Linzzle"><img src="./kaz-linzzle-cover.svg" width="560" alt="Linzzle — открыть репозиторий"></a>
+<br><br>
+<b><a href="https://github.com/Cardboard-Rockets/Linzzle">Linzzle</a></b><br>
+Командная 2D-игра: собери сервер и подключи компоненты.
+<br><br>
+<img alt="C#" src="https://img.shields.io/badge/C%23-26312D"> <img alt="Unity" src="https://img.shields.io/badge/Unity-26312D?logo=unity&amp;logoColor=white">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./kaz-vfs-cover.svg" width="560" alt="VFS Bot Checker">
+<br><br>
+<b>VFS Bot Checker</b><br>
+Telegram-бот, который отслеживает доступность записи.
+<br><br>
+<img alt="Telegram" src="https://img.shields.io/badge/Telegram-26312D?logo=telegram&amp;logoColor=69BFFA">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/kirill252252/telegram_gerund_bot"><img src="./kaz-gerund-cover.svg" width="560" alt="Gerund Bot — открыть репозиторий"></a>
+<br><br>
+<b><a href="https://github.com/kirill252252/telegram_gerund_bot">Gerund Bot</a></b><br>
+Тренажёр английского: герундий или инфинитив? Разработка на паузе.
+<br><br>
+<img alt="Python" src="https://img.shields.io/badge/Python-26312D?logo=python&amp;logoColor=FFDB66"> <img alt="Telegram Bot API" src="https://img.shields.io/badge/Telegram_Bot_API-26312D?logo=telegram&amp;logoColor=69BFFA">
+</td>
 </tr>
 </table>
-
-| Бот | Что делает |
-| :-- | :-- |
-| [Queue Bot](https://github.com/kirill252252/queue_bot_telegram) | Ведёт очередь в Telegram-группе. Можно посмотреть, кто сейчас первый, не листая чат. |
-| VFS Bot Checker | Проверяет, появилась ли свободная запись. |
-| [Gerund Bot](https://github.com/kirill252252/telegram_gerund_bot) | Даёт упражнения на английские герундии и инфинитивы. Разработка на паузе. |
-
-## Стек
-
-<img src="https://skillicons.dev/icons?i=js,react,nodejs,postgres,docker,py,cs,unity&amp;perline=8&amp;theme=dark" width="370" alt="JavaScript, React, Node.js, PostgreSQL, Docker, Python, C# и Unity">
 
 <details>
 <summary>English</summary>
 
-I'm Kirill. I build web apps and Telegram bots and work on Unity games with Cardboard Rockets. **Kenny Shop** tracks purchases from Chinese marketplaces from checkout to delivery. **Linzzle** is our 2D game about assembling and wiring a server.
+**Kenny Shop** is an order and delivery tracker for purchases from Chinese marketplaces. Customers follow their orders, and managers handle warehouse photos, parcel weights, and tracking numbers.
+
+I also build Telegram bots and work on **Linzzle**, a team-built Unity game about assembling and wiring servers.
 
 </details>
+
+## 03 / Стек
+
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,postgres,docker,py,cs,unity&amp;perline=8&amp;theme=dark" width="370" alt="JavaScript, React, Node.js, PostgreSQL, Docker, Python, C# и Unity">
+
+**Веб:** JavaScript, React, Node.js / Express, PostgreSQL и Docker.  
+**Боты:** Python и Telegram Bot API. **Игры:** C# и Unity.
