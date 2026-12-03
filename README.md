@@ -36,7 +36,7 @@ A Telegram bot that checks whether an appointment slot has opened.
 <b><a href="https://github.com/kirill252252/telegram_gerund_bot">Gerund Bot</a></b><br>
 A Telegram trainer for gerunds and infinitives. Development is paused.
 <br><br>
-One rule it teaches: <i>enjoy</i> takes the <code>-ing</code> form.
+Example: <i>I enjoy reading</i>, not <i>I enjoy to read</i>.
 </td>
 </tr>
 </table>
