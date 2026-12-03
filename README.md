@@ -1,59 +1,48 @@
-<img src="./kaz-showcase-banner.svg" width="100%" alt="Kaz | Web apps and Telegram bots">
+# Kaz
 
-## 01 / Kenny Shop
+I'm Kirill. I build web apps and Telegram bots, and I make games with Cardboard Rockets.
 
-Order from Chinese marketplaces and track delivery in one place. Customers see the purchase total and follow their parcels. Staff manage orders and add warehouse photos, parcel weights, and tracking numbers.
+## Kenny Shop
 
-<img src="./kaz-kenny-cover.svg" width="100%" alt="Kenny Shop: from a product link to delivery">
+Customers paste a product link from a Chinese marketplace, see the purchase total, and follow the parcel. The order card keeps the warehouse photos, parcel weight, and tracking number together.
 
-[View the original interface (Russian)](./kenny-shop-home.jpg)
+<img src="./kenny-shop-home.jpg" width="100%" alt="Kenny Shop homepage with a field for pasting a product link">
 
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-26312D?logo=javascript&amp;logoColor=F7DF1E"> <img alt="React" src="https://img.shields.io/badge/React-26312D?logo=react&amp;logoColor=61DAFB"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-26312D?logo=nodedotjs&amp;logoColor=8CC84B"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-26312D?logo=postgresql&amp;logoColor=8DB9F2"> <img alt="Docker" src="https://img.shields.io/badge/Docker-26312D?logo=docker&amp;logoColor=67B7FF">
+<sub>The actual Kenny Shop homepage. The app interface is in Russian.</sub>
 
-## 02 / Bots and games
+## Bots and games
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/kirill252252/queue_bot_telegram"><img src="./kaz-queue-cover.svg" width="560" alt="Queue Bot — open repository"></a>
-<br><br>
 <b><a href="https://github.com/kirill252252/queue_bot_telegram">Queue Bot</a></b><br>
-Keeps a queue in Telegram and tells people when it’s their turn.
+Runs a queue inside a Telegram group and messages people when it’s their turn.
 <br><br>
-<img alt="Python" src="https://img.shields.io/badge/Python-26312D?logo=python&amp;logoColor=FFDB66"> <img alt="Telegram Bot API" src="https://img.shields.io/badge/Telegram_Bot_API-26312D?logo=telegram&amp;logoColor=69BFFA">
+<code>/myplace</code> shows your position in the group. <code>/myqueues</code> lists your queues in a private chat.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Cardboard-Rockets/Linzzle"><img src="./kaz-linzzle-cover.svg" width="560" alt="Linzzle — open repository"></a>
-<br><br>
 <b><a href="https://github.com/Cardboard-Rockets/Linzzle">Linzzle</a></b><br>
-A team-built 2D game about assembling a server and wiring its components.
+A Cardboard Rockets game about building a server on a budget and wiring its components.
 <br><br>
-<img alt="C#" src="https://img.shields.io/badge/C%23-26312D"> <img alt="Unity" src="https://img.shields.io/badge/Unity-26312D?logo=unity&amp;logoColor=white">
+<a href="https://github.com/Cardboard-Rockets/Linzzle"><img src="https://raw.githubusercontent.com/Cardboard-Rockets/Linzzle/HEAD/Assets/Textures/Logos/LinzzleLogo.png" width="160" alt="Original Linzzle game logo"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="./kaz-vfs-cover.svg" width="560" alt="VFS Bot Checker">
-<br><br>
 <b>VFS Bot Checker</b><br>
-A Telegram bot that checks for available appointment slots.
-<br><br>
-<img alt="Telegram" src="https://img.shields.io/badge/Telegram-26312D?logo=telegram&amp;logoColor=69BFFA">
+A Telegram bot that checks whether an appointment slot has opened.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/kirill252252/telegram_gerund_bot"><img src="./kaz-gerund-cover.svg" width="560" alt="Gerund Bot — open repository"></a>
-<br><br>
 <b><a href="https://github.com/kirill252252/telegram_gerund_bot">Gerund Bot</a></b><br>
-Practise choosing between gerunds and infinitives. Development is paused.
+A Telegram trainer for gerunds and infinitives. Development is paused.
 <br><br>
-<img alt="Python" src="https://img.shields.io/badge/Python-26312D?logo=python&amp;logoColor=FFDB66"> <img alt="Telegram Bot API" src="https://img.shields.io/badge/Telegram_Bot_API-26312D?logo=telegram&amp;logoColor=69BFFA">
+One rule it teaches: <i>enjoy</i> takes the <code>-ing</code> form.
 </td>
 </tr>
 </table>
 
-## 03 / Tech stack
+## Tech stack
 
-<img src="https://skillicons.dev/icons?i=js,react,nodejs,postgres,docker,py,cs,unity&amp;perline=8&amp;theme=dark" width="370" alt="JavaScript, React, Node.js, PostgreSQL, Docker, Python, C# and Unity">
-
-**Web:** JavaScript, React, Node.js / Express, PostgreSQL and Docker.  
-**Bots:** Python and Telegram Bot API. **Games:** C# and Unity.
+**Web:** React, JavaScript, Node.js / Express, PostgreSQL, Docker  
+**Bots:** Python, Telegram Bot API  
+**Games:** Unity, C#
